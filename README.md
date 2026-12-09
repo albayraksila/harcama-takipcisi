@@ -55,7 +55,7 @@ Uygulama varsayılan olarak `http://localhost:3000` adresinde açılır.
 
 ## Canlı Demo
 
-[Netlify Linki buraya eklenecek]
+[https://harcama-takipci.netlify.app](https://harcama-takipci.netlify.app)
 
 ## Ekran Görüntüsü
 
